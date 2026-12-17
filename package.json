@@ -1,0 +1,42 @@
+{
+  "name": "opencode-code-editor",
+  "version": "2.0.0",
+  "description": "Workspace code editor GUI plugin for OpenCode Desktop (Rune): file explorer, workspace search, tabs, line-numbered editing, save and disk-change handling",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-desktop",
+    "rune",
+    "psychoscript",
+    "code-editor",
+    "editor"
+  ],
+  "license": "MIT",
+  "author": "Dean Lofts",
+  "homepage": "https://github.com/loftwah/opencode-code-editor#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/loftwah/opencode-code-editor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/loftwah/opencode-code-editor/issues"
+  },
+  "type": "module",
+  "exports": {
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "gui",
+    "!gui/tsconfig.json",
+    "README.md"
+  ],
+  "scripts": {
+    "check": "node --check gui/init.js",
+    "typecheck": "tsc -p gui/tsconfig.json",
+    "test": "node test/smoke.test.cjs"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.6.0",
+    "typescript": "^5.9.0"
+  }
+}

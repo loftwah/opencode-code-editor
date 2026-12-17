@@ -1,0 +1,10 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+# Code Editor — OpenCode Desktop (Rune) GUI plugin, contract 1.20.
+# The window half is a Psychoscript (CommonJS) plugin loaded directly from init.js.
+id = "code-editor"
+name = "Code Editor"
+version = "2.0.0"
+contract = "1.20"
+description = "Browse, search, edit and save workspace files in the session side panel"
+capabilities = ["workspace-write"]
+entry = "init.js"
