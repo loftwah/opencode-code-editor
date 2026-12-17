@@ -6,15 +6,11 @@ This is a Psychoscript (CommonJS) GUI plugin using Rune's declarative `ui.*` nod
 
 ## Install
 
-Add the package to your global OpenCode config (`~/.config/opencode/opencode.jsonc`):
+This plugin is not published to npm; install it from a checkout. Clone the repository and point your global OpenCode config (`~/.config/opencode/opencode.jsonc`) at the checkout directory:
 
-```jsonc
-{
-  "plugins": ["opencode-code-editor"]
-}
+```sh
+git clone https://github.com/loftwah/opencode-code-editor.git
 ```
-
-Or point at a local checkout:
 
 ```jsonc
 {
@@ -81,7 +77,7 @@ test/smoke.test.cjs mock-host tests for open/reload/save/new/search/explorer beh
 docs/porting-notes.md  Rune API findings, quirks and design decisions
 ```
 
-`npm pack --dry-run` ships four files: `package.json`, `README.md`, `gui/plugin.toml`, `gui/init.js` (~9 kB compressed). Type declarations, tests and docs stay in the repository.
+`npm pack --dry-run` would ship five files: `package.json`, `README.md`, `LICENSE`, `gui/plugin.toml`, `gui/init.js` (~10.6 kB compressed). Type declarations, tests and docs stay in the repository. Publishing to npm is optional and not currently done.
 
 ### Manual verification performed on OpenCode Desktop 2.6.0
 

@@ -59,7 +59,7 @@ Per the docs, the *n-th* editor a setup creates is the same host field after a h
 
 - `package.json` exports `"./gui-experimental": "./gui/plugin.toml"`; the official docs require this export to resolve to a file named `plugin.toml`.
 - `files` includes `gui` but excludes `gui/tsconfig.json`; dev-only docs and tests are not published.
-- The plugin is installed from npm as `"opencode-code-editor"` in global `opencode.json(c)`; OpenCode Desktop loads GUI parts of plugins from the server it runs.
+- The package is structured for npm and `exports` resolves to `plugin.toml`, but it is currently **not published to npm** — install it from a local checkout path in global `opencode.json(c)`. If published later, the same export lets it load by package name; OpenCode Desktop loads GUI parts of plugins from the server it runs.
 - `:schema` in `plugin.toml` is relative to `gui/`, hence `../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json`.
 
 ## Manual test log (OpenCode Desktop 2.6.0, macOS, 2026-12-17/18)
